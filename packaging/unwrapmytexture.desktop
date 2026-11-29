@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=UNWRAPMYTEXTURE
+Comment=Extract textures from photographs
+Exec=unwrapmytexture
+Icon=unwrapmytexture
+Categories=Graphics;
+Terminal=false
